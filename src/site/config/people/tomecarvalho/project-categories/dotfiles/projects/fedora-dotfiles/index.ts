@@ -3,24 +3,24 @@ import terms from "../../../../terms";
 import { Content as DescriptionEn } from "./description.en.md";
 import { Content as DescriptionPt } from "./description.pt.md";
 
-const fedoraWorkstation = {
+const fedoraDotfiles = {
   name: {
-    en: "Fedora Workstation - Post-Install",
-    pt: "Fedora Workstation - Pós-Instalação",
+    en: "Fedora Dotfiles",
+    pt: "Fedora Dotfiles",
   },
   description: {
     en: DescriptionEn,
     pt: DescriptionPt,
   },
   imageUrl:
-    "https://fedoraproject.org/assets/images/fedora-workstation-logo.png",
+    "https://upload.wikimedia.org/wikipedia/commons/4/41/Fedora_icon_(2021).svg",
   links: [
     {
       icon: "mdi:github",
-      href: "https://github.com/tomecarvalho/fedora-workstation",
+      href: "https://github.com/tomecarvalho/fedora-dotfiles",
       label: terms.gitHub,
     },
   ],
 } as const satisfies Project;
 
-export default fedoraWorkstation;
+export default fedoraDotfiles;
